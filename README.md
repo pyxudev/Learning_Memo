@@ -1,6 +1,7 @@
 # Learning_Memo
 
 - This is a learning memo project with Japanese and English.
+[Start Reading docs now!](./index.md)
 
 ## How to use
 

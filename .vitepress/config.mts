@@ -9,7 +9,6 @@ export default defineConfig({
     nav: [
       { text: 'Home', link: '/' }
     ],
-
     sidebar: [
       {
         text: 'Doc Index',
